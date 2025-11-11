@@ -1,0 +1,90 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: linear-gradient(#fff, black);
+    background-repeat: no-repeat;
+    height: 100vh;
+}
+
+.container {
+    width: 60vh;
+    background-color: #fff;
+    margin-top: 5vh;
+    padding-top: 5vh;
+    margin-left: 80vh;
+}
+
+.container h2 {
+    color: rgb(3, 73, 73);
+    display: inline;
+    margin-right: 1vh;
+    margin-left: 2vh;
+    font-size: 5vh;
+
+}
+
+.container img {
+    height: 4.5vh;
+    width: 4.5vh;
+    margin-top: 2vh;
+}
+
+.inputField {
+    margin: 5vh 2.5vh 0 2.5vh;
+    background-color: rgb(185, 183, 183);
+    border-radius: 2vh;
+    display: flex;
+    overflow: hidden;
+}
+
+.inputField input{
+    flex: 1;
+    width: 36.2vh;
+    height: 6vh;
+    border-radius: 2vh;
+    padding-left: 2vh;
+    background-color: transparent;
+    border: none;
+    outline: none;
+    font-size: large;
+}
+
+.inputField button {
+    height: 6vh;
+    width: 10vh;
+    border-radius: 2vh;
+    background-color: rgb(1, 91, 91);
+    color: #fff;
+    border: none;
+    position: relative;
+    cursor: pointer;
+
+}
+
+
+.container .taskList ol {
+    margin-left: 5vh;
+    margin-top: 5vh;
+    font-size: larger;
+    font-weight: 600;
+    padding-bottom: 3vh;
+}
+
+.container .taskList ol li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-right: 2vh;
+    margin-bottom: 2vh;
+}
+
+i {
+  cursor: pointer;
+}
+
+i:hover {
+    color: red; 
+}
